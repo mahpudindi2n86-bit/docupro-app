@@ -1,0 +1,8 @@
+{
+  "name": "DocuPro App",
+  "short_name": "DocuPro",
+  "start_url": "/docupro-app/",
+  "display": "standalone",
+  "background_color": "#f8f9fb",
+  "theme_color": "#0b1e4d"
+}
